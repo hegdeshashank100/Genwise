@@ -17,8 +17,7 @@
 > “Your all-in-one AI toolkit for learning, creativity, and productivity.”
 
 **Overview:**  
-GenWise is a **cross-platform Flutter app** that unifies powerful AI features—document Q&A, code explanations, voice-based communication practice, UI design, resume and question paper generation—into one seamless mobile experience.  
-It integrates **Google Gemini** for generative text, **Vertex AI Imagen 2** for image generation, and **Firebase** for secure authentication and cloud data, all wrapped in a sleek Material 3 interface.
+GenWise is a cross-platform Flutter app powered by **Google Gemini** and **Firebase**, delivering AI-driven tools for learning, creativity, and productivity—including PDF Q&A, code explanation, communication practice, UI design, resume building, and image generation—all within one seamless mobile experience.
 
 ---
 
